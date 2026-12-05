@@ -47,5 +47,11 @@
     "source-available",
     "aegean-license",
     "commercial-license"
-  ]
+  ],
+  "archived": true,
+  "archived_at": "2026-11-08",
+  "archive_reason": "Retired at the user's request after the completed reforge audit and pushed repairs",
+  "archive_repo": "AegeanWorks/Lattice",
+  "archive_description": "[ARCHIVED] A provenance-first research knowledge graph for humans and AI agents. Ingest papers, record claims only with an exact quote and locator, link those claims to research questions, and let agents query a deterministic evidence graph instead of a pile of summaries.",
+  "archive_origin": "projects/Lattice"
 }
